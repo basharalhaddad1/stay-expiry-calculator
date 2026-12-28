@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stay-expiry-calculator"
+version = "0.1.0"
+description = "Calculate the last permitted day of a visa stay"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Bashar Alhaddad" }
+]
+keywords = ["visa", "stay", "expiry", "calculator", "dates"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Utilities",
+]
+
+[project.scripts]
+stay-expiry = "stay_expiry_calculator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
